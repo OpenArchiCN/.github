@@ -1,159 +1,56 @@
-<div align="center">
- 
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1000&color=2669B2&center=true&vCenter=true&width=435&lines=%E6%AC%A2%E8%BF%8E%E6%9D%A5%E5%88%B0OpenArchiCN~%3BWelcome+to+OpenArchiCN~"/>
+# OpenArchiCN · 建筑 AI 开源社区
 
-  <div>
-    <img width="100" src="https://github.com/OpenArchiCN/.github/blob/main/profile/assets/huanying.gif?raw=true"/>
-  </div>
-  
-  <div>&nbsp;</div>
-  
-  <div>
-    <a href="https://www.baidu.com/"><img src="https://img.shields.io/badge/Official%20Website-官方网站-blue?style=for-the-badge" /></a>&emsp;
-    <a href="https://mp.weixin.qq.com/"><img src="https://img.shields.io/badge/WeChat-微信公众号-07c160?style=for-the-badge" /></a>&emsp;
-    <a href="https://www.bilibili.com/"><img src="https://img.shields.io/badge/Bilibili-B站-ff69b4?style=for-the-badge" /></a>&emsp;
-  </div>
-  
-  <div>&nbsp;</div>
-</div>
+**让 AI 成为每一位建筑人的生产力**
 
-<div>&nbsp;</div>
+设计说明改了三轮，面积、层数和功能还对得上吗？从一段文字开始，试着让 AI 找出可疑的改动，自己回到原文逐条确认。
 
-<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Classical%20Building.png" width="35" height="35" /> 我们是谁（Who we are）</h2>
-<div>&nbsp;</div>
-<img align="right" width="100" src="https://github.com/user-attachments/assets/aafd2164-cf63-4b9b-84dd-9a308d1b1b16" />
+这里面向建筑设计从业者，也欢迎学生、开发者和爱好者。首个学习仓库 `arch-ai` 正在筹备，下面六个入口都可在本页阅读。
 
-<p>OpenArchiCN 是一个专注于建筑全产业链数字化的开源组织。我们汇聚了一群拥有开源精神和跨界探索精神的理想主义者，致力于通过数字化技术打破专业藩篱，分享最前沿的建筑科技知识，构建开放的行业生态。我们的价值观是：数字驱动建筑，和建设者一起进化。</p>
-<div>&nbsp;</div>
-<p>OpenArchiCN is an open-source organization dedicated to the digitalization of the entire AEC (Architecture, Engineering, and Construction) industry chain. We bring together a group of idealists with an open-source ethos and a spirit of cross-disciplinary exploration, committed to breaking professional barriers, sharing cutting-edge AEC knowledge, and building an open industry ecosystem. Our core value is: Digital-Driven AEC, growing alongside builders.</p>
+[开始学习](#开始学习) · [工具导航](#工具导航) · [工作流](#工作流) · [案例](#案例) · [开源项目](#开源项目) · [参与共建](#参与共建)
 
-<div>&nbsp;</div>
-<div>&nbsp;</div>
-<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Compass.png" width="35" height="35" /> 新手指南（Guide）</h2>
+## 开始学习
 
-<table align="center">
-  <tr>
-    <td align="left"> <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Student.png" width="30" height="30" style="vertical-align: middle;"/>
-      <b>1、你不知道从哪开始学习？</b>
-    </td>
-    <td align="left"> 请看：<a target="_blank" href="https://baidu.com">《OpenArchiCN使用指南》</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="left">
-      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Scientist.png" width="30" height="30" style="vertical-align: middle;" />
-      <b>2、你想在OpenArchiCN发起一个开源项目？</b>
-    </td>
-    <td align="left">
-      请看：<a target="_blank" href="https://baidu.com">《OpenArchiCN开源指南》</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="left">
-      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Man%20Construction%20Worker.png" width="30" height="30" style="vertical-align: middle;" />
-      <b>3、你想知道社区有哪些待建设的课题？</b>
-    </td>
-    <td align="left">
-      请看：<a target="_blank" href="https://baidu.com">《OpenArchiCN开源机遇清单》</a>
-    </td>
-  </tr>
-  <tr>
-    <td align="left">
-      <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/People/Person%20Raising%20Hand.png" width="30" height="30" style="vertical-align: middle;" />
-      <b>4、你想为社区贡献力量，但不知道怎么开始？</b>
-    </td>
-    <td align="left">
-      请加微信：XX-XXXX
-    </td>
-  </tr>
-</table>
+做一道虚构的校对题，可先用纸笔作答。
 
-<div>&nbsp;</div>
-<div>&nbsp;</div>
-<h2 align="center"><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Fire.png" width="35" height="35" /> 社区生态 (Community Ecosystem)</h2>
+> 底稿写着“首层设阅览区，二层功能待定”。润色后变成“首层设阅览区，二层设展厅”。
 
-<div>&nbsp;</div>
-<h3 align="center">🚩组织运营</h3>
-<table align="center">
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/OpenArchi-核心委员会-000000?style=for-the-badge" /><br><sub>Core-Council</sub></td>
-    <td align="center"><img src="https://img.shields.io/badge/OpenArchi-运营团队-666666?style=for-the-badge" /><br><sub>Ops-Team</sub></td>
-  </tr>
-</table>
+请 AI 分开列出两层的描述，为每条找出底稿原句。对找不到依据的内容，要求它标为“待问”。你会保留哪一句？
 
-<div>&nbsp;</div>
-<h3 align="center">🏛️ 专业学部</h3>
-<table align="center">
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/OpenArchi-建筑AI学部-blue?style=for-the-badge" /><br><sub>arch-ai</sub></td>
-    <td align="center"><img src="https://img.shields.io/badge/OpenArchi-建筑学部-336699?style=for-the-badge" /><br><sub>arch-dept</sub></td>
-    <td align="center"><img src="https://img.shields.io/badge/OpenArchi-BIM学部-green?style=for-the-badge" /><br><sub>bim-dept</sub></td>
-    <td align="center"><img src="https://img.shields.io/badge/OpenArchi-施工学部-CC3333?style=for-the-badge" /><br><sub>const-dept</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/OpenArchi-造价学部-DAA520?style=for-the-badge" /><br><sub>cost-mgmt</sub></td>
-    <td align="center"><img src="https://img.shields.io/badge/OpenArchi-电气学部-FFD700?style=for-the-badge" /><br><sub>electric-dept</sub></td>
-    <td align="center"><img src="https://img.shields.io/badge/OpenArchi-岩土学部-A0522D?style=for-the-badge" /><br><sub>geotech-dept</sub></td>
-    <td align="center"><img src="https://img.shields.io/badge/OpenArchi-暖通学部-87CEEB?style=for-the-badge" /><br><sub>hvac-dept</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/OpenArchi-水利学部-00BFFF?style=for-the-badge" /><br><sub>hydraulic-eng</sub></td>
-    <td align="center"><img src="https://img.shields.io/badge/OpenArchi-室内学部-orange?style=for-the-badge" /><br><sub>interior-dept</sub></td>
-    <td align="center"><img src="https://img.shields.io/badge/OpenArchi-园林学部-44cc11?style=for-the-badge" /><br><sub>landscape-dept</sub></td>
-    <td align="center"><img src="https://img.shields.io/badge/OpenArchi-地产学部-red?style=for-the-badge" /><br><sub>real-estate</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/OpenArchi-路桥学部-8B4513?style=for-the-badge" /><br><sub>road-bridge</sub></td>
-    <td align="center"><img src="https://img.shields.io/badge/OpenArchi-结构学部-778899?style=for-the-badge" /><br><sub>structural-eng</sub></td>
-    <td align="center"><img src="https://img.shields.io/badge/OpenArchi-监理学部-FF69B4?style=for-the-badge" /><br><sub>supervision</sub></td>
-    <td align="center"><img src="https://img.shields.io/badge/OpenArchi-给排水学部-0000FF?style=for-the-badge" /><br><sub>water-supply</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/更多学部-筹备中-lightgrey?style=for-the-badge" /><br><sub>upcoming</sub></td>
-    <td align="center"><img src="https://img.shields.io/badge/更多学部-筹备中-lightgrey?style=for-the-badge" /><br><sub>upcoming</sub></td>
-    <td align="center"><img src="https://img.shields.io/badge/更多学部-筹备中-lightgrey?style=for-the-badge" /><br><sub>upcoming</sub></td>
-    <td align="center"><img src="https://img.shields.io/badge/更多学部-筹备中-lightgrey?style=for-the-badge" /><br><sub>upcoming</sub></td>
-  </tr>
-</table>
+**对照答案**　首层描述可保留。二层从“待定”变成了确定用途，应恢复“二层功能待定”，再向设计负责人核实。
 
-<div>&nbsp;</div>
-<h3 align="center">🧱 材料与设备组</h3>
-<table align="center">
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/OpenArchi-建筑材料组-9932CC?style=for-the-badge" /><br><sub>material-dept</sub></td>
-    <td align="center"><img src="https://img.shields.io/badge/OpenArchi-建筑设备组-C0C0C0?style=for-the-badge" /><br><sub>equip-facility</sub></td>
-  </tr>
-</table>
+**[反馈这道校对题][反馈]**　请写明哪一步出了问题、你预期看到什么、实际得到什么。例如，“核对二层用途时，我预期保留‘待定’，AI 却写成了‘展厅’”。
 
+公开提交需登录 GitHub。请只用虚构例子，不要上传真实图纸或客户信息。
 
-<div>&nbsp;</div>
-<h3 align="center">⚖️ 规范与注考组</h3>
-<table align="center">
-  <tr>
-    <td align="center"><img src="https://img.shields.io/badge/OpenArchi-规范标准组-6B8E23?style=for-the-badge" /><br><sub>standard-legal</sub></td>
-    <td align="center"><img src="https://img.shields.io/badge/OpenArchi-注册考试组-4682B4?style=for-the-badge" /><br><sub>reg-exam</sub></td>
-  </tr>
-</table>
+## 工具导航
 
-<div>&nbsp;</div>
-<div>&nbsp;</div>
-<div>&nbsp;</div>
-<div>&nbsp;</div>
-<br />
-<br />
-<p align="center">✦ ✦ ✦</p>
-<br />
+| 手边的工具 | 适合交给它的事 | 你来检查 |
+| --- | --- | --- |
+| 已获准使用的文本模型 | 拆句，列出原文与改稿的差异 | 引文能否逐字找回 |
+| 表格 | 把面积、单位和所属楼层分列 | 是否混用了总量与分项 |
+| 支持搜索的文档阅读器 | 定位原句及前后段 | 是否读到了有效版本 |
 
-<div align="center">
-  <h2>建筑开源数字化力量</h2>
-  <p style="color: #666; max-width: 500px; line-height: 1.6;">
-    OpenArchiCN <br />
-    与学习者共同前行<br />
-    向建筑未来贡献力量
-  </p>
-</div>
+仅使用虚构练习材料。项目图纸、地址、客户资料和未公开方案请留在获准的工作环境中。
 
-<br />
+## 工作流
 
+1. **选底稿**　写清版本，给句子编号。
+2. **让 AI 比对**　逐项标出“一致、冲突、无依据”，附原句编号。
+3. **人工复核**　回查原句，尤其留意数字、否定词和“暂定”。
+4. **留记录**　写下改了什么、依据在哪、还有什么要问。缺依据的地方先留空。
 
+## 案例
 
+虚构任务书写“阅览区约 80 平方米”，摘要写“阅览区 80 平方米”。数字没变，“约”却消失了。请在差异表里单列“确定程度”，再让 AI 重做一遍。检查它是否把估算写成了承诺。
+
+## 开源项目
+
+`arch-ai` 将从设计说明核对开始，提供练习、参考答案和复核表。后续课题包括图纸目录比对、会议纪要追踪和模型字段检查。欢迎带着反例来检验方法。
+
+## 参与共建
+
+挑一句 AI 容易改错的话，用虚构素材写出底稿、改稿、你期待的判断和理由。先试着让同伴只看底稿做判断，看看条件是否交代完整。
+
+维护者　OpenArchiCN 社区编辑组 · 2026-12-15 · 首期筹备中
+
+[反馈]: https://github.com/OpenArchiCN/.github/issues
